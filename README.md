@@ -16,6 +16,22 @@ npm run dev
 
 This will start both the backend server (port 5000) and React frontend (port 3000).
 
+### Build and run with Docker
+
+Prerequisite: Ensure you have [installed docker](https://docs.docker.com/engine/install/)
+
+1. Build the docker image with:
+```bash
+    sudo docker build -t mapper:1.0.0 .
+```
+
+2. Run the docker image with:
+```bash
+    sudo docker run mapper:1.0.0
+```
+
+TODO: deploy a release with a docker container
+
 ## Usage
 
 - Fill out the form to submit mutual aid activities
